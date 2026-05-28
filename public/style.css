@@ -1,0 +1,55 @@
+:root{
+    --red:rgb(170, 70, 46);
+    --ye:rgb(235, 196, 129);
+    --wh:rgb(213, 199, 160);
+    --or:rgb(174, 84, 50);
+}
+
+h1,h2,h3,h4,.h1,.h2,.h3,.h4{
+  font-family: "Cinzel", serif;
+  font-weight: 400;
+  font-style: normal;
+  color: var(--red);
+  -webkit-text-stroke:1px var(--ye);
+   
+   
+
+}
+h1{
+    transform: scale(2);
+    background-color: rgba(10, 10, 10, 0.6);
+    border-radius: 5px;
+}
+body{
+    background-color: var(--or);
+}
+/* Header */
+.header-img{
+    height: 100vh;
+    background-image: url(https://cdn.hswstatic.com/gif/chatgpt-image-jan-7-2026-08-42-13-am.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+/* Navbar */
+
+ul{ 
+    color: black !important;
+}
+.navbar{
+    height: 75px;
+    background-color: rgb(222, 70, 21);
+}
+.nav-link{
+    font-weight: bold;
+    color: var(--wh);
+    transition: 0.3s;
+    
+}
+.nav-link:hover{
+    color: var(--ye);
+    transform: scale(1.1);
+}
+.navbar img{
+    height: 100px;
+    border-radius: 50%;
+}
